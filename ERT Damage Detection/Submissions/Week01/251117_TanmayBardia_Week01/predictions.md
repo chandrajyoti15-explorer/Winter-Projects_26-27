@@ -1,0 +1,1 @@
+because thetha is a linear equation of noisy voltages v, doubling sd in noise_std should double the sd of rho_hat. and because sigma is inverse of rho and we are reporting sigma, delta sigma = -delta rho / rho^2, which is still linear in delta rho for small noise, so the spread of sigma1 will also roughly double.

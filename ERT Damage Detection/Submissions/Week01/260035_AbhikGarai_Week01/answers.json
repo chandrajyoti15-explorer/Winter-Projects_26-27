@@ -1,0 +1,12 @@
+{
+  "sigma1_2param": 1.488e+00,
+  "sigma2_2param": 2.415e-01,
+  "sigma1": 1.851e+00,
+  "sigma2": 2.307e-01,
+  "v0": -7.369e-02,
+  "residual_rms_3param": 3.833e-03,
+  "sigma1_sklearn": 1.851e+00,
+  "sigma2_sklearn": 2.307e-01,
+  "E1": 5.402e+00,
+  "E2": 4.334e+01
+}
